@@ -7,7 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [1.1.0] - 2026-11-19
+## [1.1.0] - 2026-12-16
 
 ### Changed
 
@@ -18,7 +18,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Contributor Covenant Code of Conduct is now enabled via the built-in `way_of_working` feature (`require 'way_of_working/code_of_conduct/contributor_covenant'`) instead of the separate `way_of_working-code_of_conduct-contributor_covenant` plugin gem.
 - GitHub audit is now enabled via the built-in `way_of_working` feature (`require 'way_of_working/audit/github'`) instead of the separate `way_of_working-audit-github` plugin gem.
 - Semantic Versioning is now enabled via the built-in `way_of_working` feature (`require 'way_of_working/versioning/semver'`).
-- Upgraded `way_of_working-code_linting-hdi` to `~> 1.2.0`, which switches to MegaLinter v9.
+- Upgraded `way_of_working` to `~> 2.3`.
+- Upgraded `way_of_working-code_linting-hdi` to `~> 1.3.0`, which switches to MegaLinter v9.
 
 ## [1.0.0] - 2025-11-20
 
