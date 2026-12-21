@@ -1,0 +1,10 @@
+# Local Jekyll server that the pa11y accessibility workflows start in CI
+^https?://(localhost|127\.0\.0\.1)(:\d+)?/
+# Liquid template tags in Jekyll includes, not real URLs
+(\{\{|%7B%7B)
+# Keep a Changelog compare links for a release tag that doesn't exist until the release is tagged
+^https://github\.com/HealthDataInsight/way_of_working-for-hdi/compare/
+# Placeholder ADR filename used as an example in the decision records guidance
+0XXX-new-title\.md
+# Blocks automated requests with 403 Forbidden
+^https://www\.ssa\.gov/
