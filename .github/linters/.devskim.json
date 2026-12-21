@@ -1,0 +1,7 @@
+{
+  "Globs": [
+    "**/.git/**",
+    "**/megalinter-reports/**",
+    "**/.github/workflows/pa11y/urls.json"
+  ]
+}

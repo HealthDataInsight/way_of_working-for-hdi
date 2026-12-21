@@ -1,0 +1,18 @@
+{
+  "extends": "stylelint-config-standard",
+  "overrides": [
+    {
+      "files": ["**/*.scss"],
+      "customSyntax": "postcss-scss",
+      "plugins": ["stylelint-scss"],
+      "rules": {
+        "annotation-no-unknown": [true, { "ignoreAnnotations": ["default"] }],
+        "at-rule-no-unknown": null,
+        "import-notation": null,
+        "no-duplicate-at-import-rules": null,
+        "no-invalid-position-at-import-rule": null,
+        "scss/at-rule-no-unknown": true
+      }
+    }
+  ]
+}
